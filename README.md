@@ -52,7 +52,7 @@ sudo whoami
 ### **Installation**
 ```bash
 # 1. Download GhostDOS
-git clone https://github.com/yourusername/ghostdos.git
+git clone https://github.com/razielapps/ghostdos.git
 cd ghostdos
 
 # 2. Run setup script (as root)
